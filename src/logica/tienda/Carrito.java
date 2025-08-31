@@ -59,17 +59,22 @@ public class Carrito {
         }
         System.out.println("El total de la compra es de : $"+total+" pesos");
         System.out.println("El total de la compra con descuentos aplicados es de :$"+totalConDescuento);
+        
     }
     
     public void vaciarCarrito(){
         productos.clear();
     }
     
-    public double obtenerTotal(){
+    public double obtenerTotal(DiscountManager gestor,String cupon){
         double total = 0;
+        double totalConDescuento=0;
         for (Producto p : productos){
             total += p.getPrecio();
+            totalConDescuento += p.obtenerPrecioDescuento(p, gestor, cupon);
         }
-        return total;
+        return totalConDescuento;
+       
+        
     }
 }

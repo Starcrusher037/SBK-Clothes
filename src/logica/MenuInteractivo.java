@@ -53,14 +53,14 @@ public class MenuInteractivo {
                     miCarrito.agregarProductos(productos.get(productoEscogido));
                   //  System.out.println("\nPara el cliente ");
                   //  cliente.mostrarCliente(cliente);
-                    miCarrito.mostrarCarrito(gestor,"invierno2025");
+                    miCarrito.mostrarCarrito(gestor,"invierno2025");//ASUMIMOS QUE TIENEN EL CODIGO COORECTO
                     break;
                 case 4:
                     miCarrito.eliminarProducto(sc);
                     break;
                     
-                case 5: //Simular pago para vaciar carrito, aunque se podria implementar por separado
-                    System.out.println("El total a pagar por tu carrito es de: $"+miCarrito.obtenerTotal());
+                case 5: //Simular pago para vaciar carrito, ingresamos un codigo valido para simular
+                    System.out.println("El total a pagar por tu carrito es de: $"+miCarrito.obtenerTotal(gestor,"invierno2025"));
                     System.out.println("Procesando pago...");
                     System.out.println("Pago aceptado.");
                     //CARRITO VACIADO PARA EL PROXIMO CLIENTE
