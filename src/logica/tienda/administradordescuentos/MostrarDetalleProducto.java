@@ -1,5 +1,8 @@
 
-package logica.tienda;
+package logica.tienda.administradordescuentos;
+
+import logica.tienda.Producto;
+import logica.tienda.administradordescuentos.Decorator;
 
 
 public class MostrarDetalleProducto extends Decorator{

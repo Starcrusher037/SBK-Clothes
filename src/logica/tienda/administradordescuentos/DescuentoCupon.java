@@ -1,8 +1,10 @@
 
-package logica.tienda;
+package logica.tienda.administradordescuentos;
 
+import logica.tienda.administradordescuentos.Decorator;
 import java.util.Scanner;
 import logica.DiscountManager;
+import logica.tienda.Producto;
 
 public class DescuentoCupon extends Decorator {
    private Scanner sc;

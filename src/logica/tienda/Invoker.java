@@ -2,6 +2,7 @@
 
 package logica.tienda;
 
+import logica.tienda.administradordescuentos.Command;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;

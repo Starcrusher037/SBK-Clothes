@@ -1,7 +1,9 @@
 
-package logica.tienda;
+package logica.tienda.administradordescuentos;
 
+import logica.tienda.administradordescuentos.Decorator;
 import logica.DiscountManager;
+import logica.tienda.Producto;
 
 public class DescuentoSegunPrecio extends Decorator {
     

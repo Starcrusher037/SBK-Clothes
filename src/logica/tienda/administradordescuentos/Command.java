@@ -1,5 +1,7 @@
 
-package logica.tienda;
+package logica.tienda.administradordescuentos;
+
+import logica.tienda.Producto;
 
 
 public interface Command {

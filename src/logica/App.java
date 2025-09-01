@@ -1,10 +1,10 @@
 package logica;
 
 import java.util.Scanner;
-import logica.tienda.DescuentoCupon;
-import logica.tienda.DescuentoSegunPrecio;
+import logica.tienda.administradordescuentos.DescuentoCupon;
+import logica.tienda.administradordescuentos.DescuentoSegunPrecio;
 import logica.tienda.Invoker;
-import logica.tienda.MostrarDetalleProducto;
+import logica.tienda.administradordescuentos.MostrarDetalleProducto;
 
 
 public class App {

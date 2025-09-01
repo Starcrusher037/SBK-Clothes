@@ -1,6 +1,7 @@
 
 package logica.tienda;
 
+import logica.tienda.administradordescuentos.Component;
 import java.util.List;
 import logica.DiscountManager;
 

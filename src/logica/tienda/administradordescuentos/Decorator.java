@@ -1,5 +1,5 @@
 
-package logica.tienda;
+package logica.tienda.administradordescuentos;
 
 
 public abstract class Decorator implements Component,Command {
