@@ -10,13 +10,15 @@ public class ValidacionOpciones {
     
     //VALIDA UN NUMERO ENTERO, EN ESTE CASO SIRVE PARA VALIDAR LAS OPCIONES DEL USUARIO
     public static int validarOpcion(Scanner sc,int minimo, int maximo){
-        System.out.println("\nIngresa el numero de tu eleccion");
+        
         int opcion;
         while (true){
             try {
                 opcion = sc.nextInt();
                 sc.nextLine();
-                if (opcion >= minimo && opcion <= maximo) break;
+                if (opcion >= minimo && opcion <= maximo) { 
+                    break;
+                }
                 else System.out.println("Debes ingresar un numero valido entre "+minimo+" y "+maximo);
             } catch (InputMismatchException e) {
                 System.out.println("Debes ingresar un caracter valido");

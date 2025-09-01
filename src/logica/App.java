@@ -20,7 +20,7 @@ public class App {
         
         MenuInteractivo menuPrincipal = new MenuInteractivo();
         menuPrincipal.ejecutarMenu(sc, controlador);
-              
+        System.out.printf("%58s\n","____HASTA PRONTO____");
     }
 }
 

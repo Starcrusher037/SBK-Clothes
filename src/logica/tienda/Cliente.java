@@ -60,6 +60,7 @@ public class Cliente {
         String apellido = sc.nextLine();
         int rut = ValidacionOpciones.verificarRut(sc);
         String rutCompleto = ValidacionOpciones.calcularDV(rut);
+        System.out.println("Ahora ingresa la edad");
         int edad = ValidacionOpciones.validarOpcion(sc, 18, 80);
         c.setNombre(nombre);
         c.setApellido(apellido);
@@ -67,11 +68,8 @@ public class Cliente {
         c.setEdad(edad);
     }
     
-    public void mostrarCliente(Cliente cliente){
-        System.out.println("DATOS DEL CLIENTE");
-        System.out.println("Nombre: "+ cliente.getNombre()+""+cliente.getApellido());
-        System.out.println("Rut: "+cliente.getRut());
-        System.out.println("Edad: "+cliente.getEdad());
+    public void mostrarCliente(){
+        System.out.printf("DATOS DEL CLIENTE\nNombre: %s %s\nRut: %s\n", getNombre(), getApellido(), getRut());
     }
     
 }

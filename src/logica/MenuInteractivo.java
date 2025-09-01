@@ -26,7 +26,7 @@ public class MenuInteractivo {
          System.out.println("___BIENVENIDOS A LA TIENDITA DE ROPA DE DUOC-UC___");
         while (true){
             Menu.mostrarMenu();
-            int eleccionCategoria = ValidacionOpciones.validarOpcion(sc, 1, 5);
+            int eleccionCategoria = ValidacionOpciones.validarOpcion(sc, 1, 6);
             switch (eleccionCategoria){
                 case 1:// SE MUESTRAN LOS PRODUCTOS EN LA LISTA RECORRIENDO CON UN FOR (PRODUCTOS EN STOCK)
                     System.out.println("                       __PRODUCTOS EN STOCK__");
@@ -47,26 +47,35 @@ public class MenuInteractivo {
                     break;
                     
                 case 3:
-                   // cliente.crearClienteTemporal(cliente, sc);
+                    
                     System.out.print("Considera el # del producto,");
                     productoEscogido = ValidacionOpciones.validarOpcion(sc, 1, productos.size())-1;
                     miCarrito.agregarProductos(productos.get(productoEscogido));
-                  //  System.out.println("\nPara el cliente ");
-                  //  cliente.mostrarCliente(cliente);
+                     if (miCarrito.getProductos().size() <2) cliente.crearClienteTemporal(cliente, sc);
+                    cliente.mostrarCliente();
                     miCarrito.mostrarCarrito(gestor,"invierno2025");//ASUMIMOS QUE TIENEN EL CODIGO COORECTO
+                    
                     break;
                 case 4:
                     miCarrito.eliminarProducto(sc);
                     break;
                     
                 case 5: //Simular pago para vaciar carrito, ingresamos un codigo valido para simular
+                    System.out.println("Para el cliente:");
+                    cliente.mostrarCliente();
                     System.out.println("El total a pagar por tu carrito es de: $"+miCarrito.obtenerTotal(gestor,"invierno2025"));
                     System.out.println("Procesando pago...");
                     System.out.println("Pago aceptado.");
                     //CARRITO VACIADO PARA EL PROXIMO CLIENTE
                     miCarrito.vaciarCarrito();
+                    break;
                     
+                case 6:
+                    System.out.printf("%60s\n","SALIENDO DEL PROGRAMA...");
+                    return;
+                
                 default:
+                    System.out.println("Opcion no valida");
             }
         }
               

@@ -10,6 +10,11 @@ import logica.DiscountManager;
 public class Carrito {
     
     private List<Producto> productos = new ArrayList<>();
+
+    public List<Producto> getProductos() {
+        return productos;
+    }
+    
     
     public Carrito (){}
     
@@ -74,7 +79,5 @@ public class Carrito {
             totalConDescuento += p.obtenerPrecioDescuento(p, gestor, cupon);
         }
         return totalConDescuento;
-       
-        
     }
 }
